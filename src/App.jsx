@@ -1,13 +1,11 @@
-import { ModeToggle } from "./components/mode-toggle";
-import { Button } from "./components/ui/button";
+import { Route, Routes } from "react-router";
+import Main from "./pages/main";
 
 function App() {
   return (
-    <div>
-      <h1 className="text-xl">Hello World</h1>
-      <Button>Click me</Button>
-      <ModeToggle/>
-    </div>
+    <Routes>
+      <Route index element={<Main />} />
+    </Routes>
   );
 }
 
